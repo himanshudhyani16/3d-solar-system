@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar System Explorer 3D</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 3D Container -->
+    <div id="canvas-container"></div>
+
+    <!-- UI Overlay -->
+    <div id="ui-layer">
+      <!-- <div id="instructions">
+        Left Click: Rotate &nbsp;|&nbsp; Right Click: Pan &nbsp;|&nbsp; Scroll:
+        Zoom &nbsp;|&nbsp; Click Planet: Info
+      </div> -->
+
+      <div id="info-panel">
+        <h1 id="panel-title">Earth</h1>
+        <div id="panel-content">
+          <p>
+            Earth is the third planet from the Sun and the only astronomical
+            object known to harbor life.
+          </p>
+          <div class="stat-row">
+            <span class="stat-label">Diameter</span
+            ><span class="stat-value">12,742 km</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Day Length</span
+            ><span class="stat-value">24 hours</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Orbital Period</span
+            ><span class="stat-value">365.25 days</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="controls-panel">
+        <button class="nav-btn" onclick="focusCamera('Sun')">Sun</button>
+        <button class="nav-btn" onclick="focusCamera('Mercury')">
+          Mercury
+        </button>
+        <button class="nav-btn" onclick="focusCamera('Venus')">Venus</button>
+        <button class="nav-btn" onclick="focusCamera('Earth')">Earth</button>
+        <button class="nav-btn" onclick="focusCamera('Moon')">Moon</button>
+        <button class="nav-btn" onclick="focusCamera('Mars')">Mars</button>
+        <button class="nav-btn" onclick="focusCamera('Jupiter')">
+          Jupiter
+        </button>
+        <button class="nav-btn" onclick="focusCamera('Saturn')">Saturn</button>
+        <button class="nav-btn" onclick="focusCamera('Uranus')">Uranus</button>
+        <button class="nav-btn" onclick="focusCamera('Neptune')">
+          Neptune
+        </button>
+        <button class="nav-btn" onclick="setTopView()">Top View</button>
+        <button class="nav-btn" onclick="toggleOrbits()">Toggle Orbits</button>
+      </div>
+    </div>
+
+    <div id="loader">Initializing Solar System Simulation...</div>
+
+    <!-- Three.js Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
